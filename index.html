@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Model Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>AI Model Marketplace</h1>
+        <p>A decentralized marketplace for buying and selling access to AI models using cryptocurrency</p>
+    </header>
+
+    <main>
+        <section id="marketplace">
+            <h2>Available Models</h2>
+            <div id="models-container" class="models-grid">
+                <!-- Models will be loaded here by JavaScript -->
+            </div>
+        </section>
+
+        <section id="buy-model">
+            <h2>Buy Model Access</h2>
+            <form id="buy-form">
+                <div class="form-group">
+                    <label for="model-id">Model ID:</label>
+                    <input type="text" id="model-id" required>
+                </div>
+                <div class="form-group">
+                    <label for="payment-method">Payment Method:</label>
+                    <select id="payment-method" required>
+                        <option value="">Select a method</option>
+                        <option value="ethereum">Ethereum (ETH)</option>
+                        <option value="bitcoin">Bitcoin (BTC)</option>
+                        <option value="usdc">USD Coin (USDC)</option>
+                    </select>
+                </div>
+                <button type="submit">Purchase Access</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Model Marketplace. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
